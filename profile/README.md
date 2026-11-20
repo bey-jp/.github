@@ -5,6 +5,7 @@ Hacking gadgets into physical remotes and panels for **Home Assistant**.
 
 - 🌐 Blog: [bey.jp](https://bey.jp/)
 - ▶️ YouTube: [@bey-jp](https://www.youtube.com/@bey-jp)
+- 𝕏: [@bey_jpp](https://x.com/bey_jpp)
 
 ## Projects
 
