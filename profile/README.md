@@ -1,0 +1,16 @@
+# Beヨンド（bey.jp）
+
+ガジェットをハックして **Home Assistant** のスイッチ・リモコンにするプロジェクト集です。
+Hacking gadgets into physical remotes and panels for **Home Assistant**.
+
+- 🌐 Blog: [bey.jp](https://bey.jp/)
+- ▶️ YouTube: [@bey-jp](https://www.youtube.com/@bey-jp)
+
+## Projects
+
+| Repository | 内容 / What it does |
+|---|---|
+| [trimui-brick-ha-switch](https://github.com/bey-jp/trimui-brick-ha-switch) | 携帯ゲーム機 TRIMUI BRICK Pro を HA のリモコンに（20 スイッチ・カメラ表示・来客通知）<br>TRIMUI BRICK Pro handheld as a Home Assistant remote |
+| [smc-pad-ha](https://github.com/bey-jp/smc-pad-ha) | Bluetooth MIDI パッド M-VAVE SMC-PAD を HA の物理リモコンに<br>M-VAVE SMC-PAD BLE MIDI pad as a physical Home Assistant remote |
+| [kindle-ha-panel](https://github.com/bey-jp/kindle-ha-panel) | 脱獄 Kindle の e-ink タッチパネルを HA のスイッチパネルに<br>Jailbroken Kindle e-ink touch panel for Home Assistant |
+| [trimui-brick-chrome](https://github.com/bey-jp/trimui-brick-chrome) | TRIMUI BRICK Pro で Google Chrome（日本語入力・SMB マウント対応の日本語版フォーク）<br>Japanese fork of Chrome on TRIMUI Brick Pro |
