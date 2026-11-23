@@ -16,3 +16,4 @@ Hacking gadgets into physical remotes and panels for **Home Assistant**.
 | [kindle-ha-panel](https://github.com/bey-jp/kindle-ha-panel) | 脱獄 Kindle の e-ink タッチパネルを HA のスイッチパネルに<br>Jailbroken Kindle e-ink touch panel for Home Assistant |
 | [trimui-brick-chrome](https://github.com/bey-jp/trimui-brick-chrome) | TRIMUI BRICK Pro で Google Chrome（日本語入力・SMB マウント対応の日本語版フォーク）<br>Japanese fork of Chrome on TRIMUI Brick Pro |
 | [fm1-felucca-pi](https://github.com/bey-jp/fm1-felucca-pi) | FM シンセ M-VAVE FM-1 にカスタムファーム Felucca を Raspberry Pi から書き込む（HA の音声で USB が切れる問題の対策つき）<br>Flash Felucca firmware to M-VAVE FM-1 from a Raspberry Pi running Home Assistant |
+| [home-assistant-setup](https://github.com/bey-jp/home-assistant-setup) | AI に渡すだけで Home Assistant サーバーを作れる指示書（Green・ミニ PC・Raspberry Pi 5）<br>AI-readable instructions to set up a Home Assistant server |
